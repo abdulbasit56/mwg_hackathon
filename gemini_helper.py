@@ -6,7 +6,7 @@ from pathlib import Path
 import streamlit as st
 from google import genai
 from PIL import Image
-MODEL = "gemini-3.6-flash" # use the exact name shown in AI Studio
+MODEL = "gemini-4-hydrogen" # use the exact name shown in AI Studio
 
 # secrets.toml next to this file, so it works whatever folder `streamlit run` is started from
 _LOCAL_SECRETS = Path(__file__).resolve().parent / ".streamlit" / "secrets.toml"
